@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1b; --acc:#1f3a5f; --acc-fg:#fff; --bd:#9aa5b1; --mut:#4a5560; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14181d; --fg:#eef1f4; --acc:#7fb0e8; --acc-fg:#0b1118; --bd:#56626f; --mut:#b4bec8; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:18px/1.55 system-ui, sans-serif; }
+main { max-width:42rem; margin:0 auto; padding:1rem; }
+h1 { font-size:1.6rem; } h2 { font-size:1.25rem; margin-top:1.6rem; } h1:focus, h2:focus { outline:none; }
+a { color:var(--acc); }
+nav { display:grid; gap:.6rem; margin:1rem 0; }
+button, input, textarea { font:inherit; color:inherit; }
+button { min-height:44px; padding:.5rem 1rem; border:2px solid var(--acc); border-radius:.5rem; background:transparent; cursor:pointer; margin:.25rem .25rem .25rem 0; }
+button.primario { background:var(--acc); color:var(--acc-fg); }
+button:disabled { opacity:.5; cursor:default; }
+:focus-visible { outline:3px solid var(--acc); outline-offset:2px; }
+label { display:block; margin-top:1rem; font-weight:600; }
+textarea, input[type=text], input[type=password] { width:100%; padding:.5rem; border:2px solid var(--bd); border-radius:.4rem; background:transparent; }
+.domanda { font-size:1.25rem; font-weight:600; }
+.corso, .meta, .nota { color:var(--mut); font-size:.9rem; }
+.risposta { white-space:pre-wrap; border-left:4px solid var(--acc); padding-left:.8rem; }
+.esiti { display:flex; flex-wrap:wrap; gap:.4rem; }
+table { border-collapse:collapse; } th, td { text-align:left; padding:.2rem .8rem .2rem 0; }
+.elenco { padding-left:1.2rem; } .elenco li { margin:.6rem 0; }
